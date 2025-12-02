@@ -1,0 +1,23 @@
+cd /d "D:\Final Yr Project\phishnet_ai"
+
+FIREBASE - https://console.firebase.google.com/u/0/
+
+FLUTTER COMMANDS - 
+flutter clean
+flutter pub get
+flutter run
+
+Phishing URLs -
+http://free-gift-card.xyz
+http://win-prize-today.top
+http://bank-update-login.com/verify
+http://click-here-now-offer.com
+http://urgent-password-reset.net
+
+
+Safe URLs -
+https://google.com
+https://flutter.dev
+https://github.com
+https://firebase.google.com
+https://openai.com
